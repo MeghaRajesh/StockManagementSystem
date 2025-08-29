@@ -1,0 +1,25 @@
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 30, Date: 27-08-2025 12:19:15
+[BUY] StockId: 3, Name: MRF, Quantity Bought: 5, Date: 27-08-2025 12:19:27
+[SELL] StockId: 4, Name: UST, Quantity Sold: 50, Date: 27-08-2025 12:19:56
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:15:04
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:16:13
+[SELL] StockId: 1, Name: TCS, Quantity Sold: 100, Date: 27-08-2025 16:19:45
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:20:00
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:21:12
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:23:34
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:24:27
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:26:55
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 50, Date: 27-08-2025 16:30:29
+[SELL] StockId: 1, Name: TCS, Quantity Sold: 350, Date: 27-08-2025 16:32:01
+[BUY] StockId: 1, Name: TCS, Quantity Bought: 20, Date: 27-08-2025 17:38:10
+[SELL] StockId: 1, Name: TCS, Quantity Sold: 30, Date: 27-08-2025 17:38:26
+[BUY] StockId: 8, Name: Nice Stock, Quantity: 40, Date: 27-08-2025 20:37:56
+[BUY] StockId: 2, Name: Apple, Quantity Bought: 100, Date: 27-08-2025 20:38:40
+[SELL] StockId: 2, Name: Apple, Quantity Sold: 100, Date: 27-08-2025 20:39:20
+[ADD] StockId: 9, Name: Nice, Quantity Bought: 300, Date: 27-08-2025 20:40:02
+[BUY] StockId: 10, Name: Yayaayay, Quantity: 400, Date: 27-08-2025 20:42:56
+[BUY] StockId: 3, Name: MRF, Quantity Bought: 78, Date: 28-08-2025 08:24:20
+[SELL] StockId: 10, Name: Yayaayay, Quantity Sold: 300, Date: 28-08-2025 08:26:04
+[DELETE] StockId: 8, Name: Nice Stock, Deleted on: 28-08-2025 08:27:34
+[BUY] StockId: 8, Name: Nifty 50, Quantity: 3000, Date: 28-08-2025 08:32:33
+[SELL] StockId: 4, Name: UST, Quantity Sold: 49, Date: 28-08-2025 08:33:48

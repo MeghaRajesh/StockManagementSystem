@@ -1,0 +1,10 @@
+StockId: 1,Name: TCS,Type:Equity,Quantity: 35,Price: 532,Exchange: NSE
+StockId: 2,Name: Apple,Type:Equity,Quantity: 130,Price: 3759.13,Exchange: BSE
+StockId: 3,Name: MRF,Type:Bond,Quantity: 90,Price: 5000,Interest: 3
+StockId: 4,Name: UST,Type:Equity,Quantity: 91,Price: 90878.8,Exchange: BSE
+StockId: 5,Name: Tesla,Type:Bond,Quantity: 45,Price: 2456,Interest: 4.46
+StockId: 6,Name: Google,Type:Bond,Quantity: 42,Price: 68000,Interest: 12
+StockId: 7,Name: Mount,Type:Equity,Quantity: 40,Price: 5000,Exchange: NSE
+StockId: 9,Name: Nice,Type:Bond,Quantity: 300,Price: 3400,Interest: 3.5
+StockId: 10,Name: Indian Oil,Type:Equity,Quantity: 100,Price: 5000,Exchange: NSE
+StockId: 8,Name: Nifty 50,Type:Equity,Quantity: 3000,Price: 2.45,Exchange: NSE
